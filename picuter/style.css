@@ -1,0 +1,173 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    transition: all 0.2s linear;
+    font-family: font;
+}
+
+body {
+    background-color: red;
+    border: 8px solid black;
+    min-height: 100vh;
+    height: auto;
+}
+
+@font-face {
+    font-family: font;
+    src: url(../fonts/Vazir.ttf);
+}
+
+.container {
+    max-width: 1350px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.glass {
+    background: rgba(255, 255, 255, 0);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(0, 0, 0, 0.448);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(41, 4, 4, 0.741);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.glass:hover {
+    transform: scale(1.02);
+    background: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.15);
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    color: rgb(255, 255, 255);
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.nav-links a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    font-weight: 500;
+    font-size: 15px;
+    padding: 10px 18px;
+    cursor: pointer;
+    border-radius: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.9);
+}
+
+.nav-links a:hover {
+    color: #fff;
+    background: rgba(18, 11, 11, 0.685);
+}
+
+.References-logo {
+    text-align: center;
+    margin: 2rem 1rem;
+}
+
+.References-animation {
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+}
+
+.References-content {
+    border-radius: 40px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 10px 32px rgba(41, 4, 4, 0.741);
+    padding: 15px;
+    width: 90%;
+    max-width: 1000px;
+}
+
+.References-content:hover {
+    box-shadow: 8px 18px 35px rgba(24, 21, 21, 0.86);
+    transform: scale(1.02);
+}
+
+.Referencest-text {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    min-height: auto;
+    border: 0.5px solid black;
+    border-radius: 30px;
+    box-shadow: 4px 14px 31px rgba(41, 4, 4, 0.741);
+    background-color: rgb(255, 0, 0);
+    margin: 1rem;
+    padding: 2rem 1.5rem;
+    line-height: 1.9;
+    text-align: center;
+}
+
+.Referencest-text h2 {
+    width: 100%;
+    height: auto;
+    text-align: center;
+    padding: 0;
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.Referencest-text:hover {
+    border: 2px solid black;
+    background: rgba(255, 92, 92, 0.375);
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .Referencest-text {
+        padding: 1.5rem 1rem;
+        border-radius: 25px;
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        border-width: 4px;
+    }
+
+    .container {
+        padding: 10px;
+    }
+
+    .References-content {
+        width: 95%;
+        border-radius: 25px;
+        padding: 10px;
+    }
+
+    .Referencest-text {
+        border-radius: 20px;
+        padding: 1.2rem 0.8rem;
+        font-size: 0.95rem;
+    }
+
+    .Referencest-text h2 {
+        font-size: 1.15rem;
+    }
+}

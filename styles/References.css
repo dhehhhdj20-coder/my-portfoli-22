@@ -1,0 +1,49 @@
+.Referencest-text {
+    width: 800px;
+    height: 350px;
+    border: 0.5px solid black;
+    border-radius: 9%;
+    box-shadow: 4px 14px 31px rgba(41, 4, 4, 0.741);
+    background-color: rgb(255, 0, 0);
+    align-items: center;
+    margin: 1rem;
+    padding: 2rem 3rem 1rem 3rem;
+    line-height: 30px;
+}
+
+.Referencest-text:hover {
+    border: 2px solid black;
+    transform: rotate(2);
+    width: 810px;
+    height: 360px;
+    background: rgba(255, 92, 92, 0.375);
+    color: white;
+}
+
+.References-animation {
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+
+.References-content {
+    border-radius: 50px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    animation: slidecontent 0.5s linear 1s backwards;
+    align-self: center;
+    box-shadow: 0 10px 32px rgba(41, 4, 4, 0.741);
+    padding: 9px;
+    width: 90%;
+}
+
+.References-content:hover {
+    box-shadow: 8px 18px 35px rgba(24, 21, 21, 0.86);
+    transform: scale(1.05);
+}
+
+.References-logo {
+    text-align: center;
+    margin: 2rem;
+}

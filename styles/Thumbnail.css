@@ -1,0 +1,220 @@
+.Thumbnail {
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+
+.Thumbnail-content {
+    border-radius: 50px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    animation: slidecontent 0.5s linear 1s backwards;
+    align-self: center;
+    box-shadow: 0 10px 32px rgba(41, 4, 4, 0.741);
+    padding: 9px;
+    width: 90%;
+
+}
+
+.Thumbnail-content:hover {
+    box-shadow: 8px 18px 35px rgba(24, 21, 21, 0.86);
+    transform: scale(1.05);
+}
+
+.Thumbnail-text {
+    width: 600px;
+    height: 250px;
+    z-index: 2;
+    border: 0.5px solid black;
+    border-radius: 9%;
+    box-shadow: 4px 14px 31px rgba(41, 4, 4, 0.741);
+    background-color: rgb(255, 0, 0);
+    align-items: center;
+    margin: 1rem;
+    line-height: 30px;
+}
+
+.Thumbnail-text p {
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin-top: 1rem;
+}
+
+.Thumbnail-img {
+    width: 700px;
+    height: 350px;
+    margin: 2rem 1rem;
+    border-radius: 30px;
+    border: 2px solid rgba(50, 47, 47, 0.545);
+}
+
+.Thumbnail-text:hover {
+    border: 2px solid black;
+    transform: rotate(2);
+    width: 610px;
+    height: 260px;
+    background: rgba(255, 255, 255, 0.375);
+    color: white;
+}
+
+.Thumbnail-svg {
+    display: flex;
+    justify-content: center;
+    margin: 0 10rem 0 12rem;
+    gap: 50rem;
+}
+
+/* ========== Responsive بهتر برای Thumbnail ========== */
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+@media (max-width: 1200px) {
+    .Thumbnail-content {
+        width: 94%;
+        padding: 12px;
+    }
+
+    .Thumbnail-text {
+        width: 55%;
+        max-width: 520px;
+        height: auto;
+        min-height: 230px;
+    }
+
+    .Thumbnail-img {
+        width: 42%;
+        max-width: 520px;
+        height: auto;
+    }
+
+    .Thumbnail-svg {
+        gap: 12rem;
+        margin: 0 auto 1.8rem;
+    }
+}
+
+@media (max-width: 992px) {
+    .Thumbnail-content {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .Thumbnail-text {
+        width: 90%;
+        max-width: 600px;
+        height: auto;
+        min-height: 220px;
+        margin: 0.5rem auto;
+    }
+
+    .Thumbnail-img {
+        width: 85%;
+        max-width: 600px;
+        margin: 0.8rem auto;
+    }
+
+    .Thumbnail-svg {
+        gap: 5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .Thumbnail-content {
+        flex-direction: column;
+        width: 95%;
+        padding: 12px;
+        border-radius: 28px;
+    }
+
+    .Thumbnail-text {
+        width: 96%;
+        height: auto;
+        border-radius: 22px;
+        line-height: 1.75;
+    }
+
+    .Thumbnail-text:hover {
+        width: 97%;
+        height: auto;
+        transform: none;
+    }
+
+    .Thumbnail-img {
+        width: 94%;
+        margin: 0.8rem auto;
+        border-radius: 22px;
+    }
+
+    .Thumbnail-svg {
+        gap: 2.5rem;
+        margin: 0 auto 1.5rem;
+    }
+
+    .Thumbnail-svg img {
+        width: 85px !important;
+    }
+}
+
+@media (max-width: 576px) {
+    .Thumbnail-content {
+        width: 96%;
+        padding: 10px;
+        border-radius: 20px;
+    }
+
+    .Thumbnail-text {
+        width: 100%;
+        padding: 14px 12px;
+        border-radius: 18px;
+        margin: 0.4rem 0;
+    }
+
+    .Thumbnail-text p {
+        font-size: 0.95rem;
+        line-height: 1.7;
+    }
+
+    .Thumbnail-text:hover {
+        width: 100%;
+        transform: none;
+        background: rgba(255, 255, 255, 0.25);
+    }
+
+    .Thumbnail-img {
+        width: 100%;
+        border-radius: 18px;
+        margin: 0.6rem 0;
+    }
+
+    .Thumbnail-svg {
+        gap: 1.8rem;
+    }
+
+    .Thumbnail-svg img {
+        width: 65px !important;
+    }
+
+    .Thumbnail-title-channel-name {
+        font-size: 1.25rem;
+        text-align: center;
+        margin-bottom: 0.5rem;
+    }
+}
+
+@media (max-width: 400px) {
+    .Thumbnail-text p {
+        font-size: 0.9rem;
+    }
+
+    .Thumbnail-svg img {
+        width: 55px !important;
+    }
+}

@@ -1,0 +1,35 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  transition: all 0.2s linear;
+  font-family: font;
+}
+
+body {
+  background-color: rgb(255, 0, 0);
+  height: 100%;
+}
+
+@font-face {
+  font-family: font;
+  src: url("../fonts/Vazir.ttf");
+}
+
+/* Responsive */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 1024px) {
+  body {
+    border-width: 5px;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    border-width: 3px;
+  }
+}

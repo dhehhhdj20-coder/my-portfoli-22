@@ -1,0 +1,194 @@
+.animation {
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+
+.content {
+    border-radius: 50px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    animation: slidecontent 0.5s linear 1s backwards;
+    align-self: center;
+    box-shadow: 0 10px 32px rgba(41, 4, 4, 0.741);
+    padding: 9px;
+    width: 90%;
+}
+
+.shoe {
+    transform: rotate(-35deg);
+    animation: shoe 1s linear;
+}
+
+@keyframes shoe {
+    0% {
+        opacity: 0;
+        transform: rotate(0deg) scale(0.5);
+    }
+
+    10% {
+        opacity: 0;
+        transform: rotate(1deg) scale(1);
+    }
+
+    20% {
+        opacity: 0;
+        transform: rotate(2deg) scale(1.5);
+    }
+
+    30% {
+        opacity: 0;
+        transform: rotate(3deg) scale(2);
+    }
+
+    40% {
+        opacity: 0;
+        transform: rotate(4deg) scale(2.5);
+    }
+
+}
+
+.text {
+    width: 610px;
+    height: 260px;
+    z-index: 2;
+    border: 0.5px solid black;
+    border-radius: 35px;
+    box-shadow: 4px 14px 31px rgba(41, 4, 4, 0.741);
+    background-color: rgb(255, 0, 0);
+    align-items: center;
+    margin: 1rem;
+    line-height: 2rem;
+}
+
+
+
+
+.text p {
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    padding: 1rem;
+    width: 600px;
+    height: 200px;
+}
+
+.text:hover {
+    border: 2px solid black;
+    transform: rotate(2);
+    width: 620px;
+    height: 270px;
+    background: rgba(255, 255, 255, 0.375);
+    color: white;
+}
+
+
+
+.title-channel-name {
+    margin: 1rem 1rem 0 0;
+}
+
+/* ========== Responsive فقط برای channel name ========== */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 1024px) {
+    .content {
+        width: 95%;
+        flex-wrap: wrap;
+    }
+
+    .text {
+        width: 90%;
+        max-width: 610px;
+        height: auto;
+        min-height: 260px;
+    }
+
+    .text p {
+        width: 100%;
+        height: auto;
+    }
+
+    .svg-animation {
+        margin: 0 auto 2rem;
+        gap: 8rem;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .content {
+        flex-direction: column;
+        padding: 15px;
+        border-radius: 30px;
+    }
+
+    .text {
+        width: 95%;
+        margin: 0.8rem auto;
+        height: auto;
+    }
+
+    .text:hover {
+        width: 96%;
+        height: auto;
+    }
+
+    .svg-animation {
+        gap: 3rem;
+        margin: 0 auto 1.5rem;
+    }
+
+    .svg-animation img {
+        width: 70px !important;
+    }
+
+    .shoe {
+        max-width: 280px;
+    }
+}
+
+@media (max-width: 480px) {
+    .content {
+        width: 96%;
+        padding: 10px;
+        border-radius: 20px;
+    }
+
+    .text {
+        width: 100%;
+        border-radius: 20px;
+        margin: 0.5rem 0;
+        line-height: 1.7;
+    }
+
+    .text p {
+        padding: 0.8rem;
+        font-size: 0.95rem;
+    }
+
+    .text:hover {
+        width: 100%;
+        transform: none;
+    }
+
+    .svg-animation {
+        gap: 1.5rem;
+    }
+
+    .svg-animation img {
+        width: 55px !important;
+    }
+
+    .title-channel-name {
+        font-size: 1.2rem;
+        text-align: center;
+        margin: 0.8rem 0 0;
+    }
+}
